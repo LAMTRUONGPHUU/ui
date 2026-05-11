@@ -10,18 +10,18 @@ const buttonVariants = cva(
     variants: {
       variant: {
         default: "cn-button-variant-default",
+        omni: "cn-button-variant-omni",
+        glass: "cn-button-variant-glass",
         outline: "cn-button-variant-outline",
         secondary: "cn-button-variant-secondary",
         ghost: "cn-button-variant-ghost",
         destructive: "cn-button-variant-destructive",
         link: "cn-button-variant-link",
-        omni: "cn-button-variant-omni",
-        glass: "cn-button-variant-glass",
       },
       size: {
-        default: "cn-button-size-default",
         xs: "cn-button-size-xs",
         sm: "cn-button-size-sm",
+        default: "cn-button-size-default",
         lg: "cn-button-size-lg",
         icon: "cn-button-size-icon",
         "icon-xs": "cn-button-size-icon-xs",

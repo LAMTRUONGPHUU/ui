@@ -143,40 +143,40 @@
 
   /* MARK: Button */
   .cn-button {
-    @apply focus-visible:border-ring focus-visible:ring-ring/50 aria-invalid:ring-destructive/20 dark:aria-invalid:ring-destructive/40 aria-invalid:border-destructive dark:aria-invalid:border-destructive/50 rounded-md border border-transparent bg-clip-padding text-sm font-medium focus-visible:ring-3 aria-invalid:ring-3 active:not-aria-[haspopup]:translate-y-px [&_svg:not([class*='size-'])]:size-4;
+    @apply focus-visible:border-ring focus-visible:ring-ring/45 aria-invalid:ring-destructive/20 dark:aria-invalid:ring-destructive/35 aria-invalid:border-destructive/70 dark:aria-invalid:border-destructive/50 rounded-lg border border-transparent bg-clip-padding text-sm font-medium shadow-xs focus-visible:ring-3 aria-invalid:ring-3 active:not-aria-[haspopup]:translate-y-px [&_svg:not([class*='size-'])]:size-4;
   }
 
   .cn-button-variant-default {
-    @apply bg-primary text-primary-foreground hover:bg-primary/80;
+    @apply bg-primary text-primary-foreground shadow-sm shadow-primary/15 hover:bg-primary/90 hover:shadow-md hover:shadow-primary/20;
   }
 
   .cn-button-variant-outline {
-    @apply border-border bg-background hover:bg-muted hover:text-foreground dark:bg-input/30 dark:border-input dark:hover:bg-input/50 aria-expanded:bg-muted aria-expanded:text-foreground shadow-xs;
+    @apply border-border/90 bg-background text-foreground shadow-xs hover:border-foreground/20 hover:bg-muted/70 dark:border-input dark:bg-input/20 dark:hover:bg-input/40 aria-expanded:border-foreground/20 aria-expanded:bg-muted aria-expanded:text-foreground;
   }
 
   .cn-button-variant-secondary {
-    @apply bg-secondary text-secondary-foreground hover:bg-secondary/80 aria-expanded:bg-secondary aria-expanded:text-secondary-foreground;
+    @apply bg-secondary text-secondary-foreground shadow-xs hover:bg-secondary/80 hover:shadow-sm aria-expanded:bg-secondary aria-expanded:text-secondary-foreground;
   }
 
   .cn-button-variant-ghost {
-    @apply hover:bg-muted hover:text-foreground dark:hover:bg-muted/50 aria-expanded:bg-muted aria-expanded:text-foreground;
+    @apply shadow-none hover:bg-muted/70 hover:text-foreground dark:hover:bg-muted/45 aria-expanded:bg-muted aria-expanded:text-foreground;
   }
 
   .cn-button-variant-destructive {
-    @apply bg-destructive/10 hover:bg-destructive/20 focus-visible:ring-destructive/20 dark:focus-visible:ring-destructive/40 dark:bg-destructive/20 text-destructive focus-visible:border-destructive/40 dark:hover:bg-destructive/30;
+    @apply border-destructive/15 bg-destructive/10 text-destructive shadow-xs shadow-destructive/10 hover:border-destructive/25 hover:bg-destructive/15 focus-visible:border-destructive/40 focus-visible:ring-destructive/20 dark:bg-destructive/15 dark:hover:bg-destructive/25 dark:focus-visible:ring-destructive/35;
   }
 
   .cn-button-variant-link {
-    @apply text-primary underline-offset-4 hover:underline;
+    @apply h-auto border-transparent bg-transparent px-0 text-primary shadow-none underline-offset-4 hover:text-primary/80 hover:underline;
   }
 
-.cn-button-variant-omni {
-  @apply border border-primary/20 bg-primary/10 text-primary shadow-sm shadow-primary/20 hover:bg-primary hover:text-primary-foreground hover:shadow-md hover:shadow-primary/30;
-}
+  .cn-button-variant-omni {
+    @apply border-primary/20 bg-linear-to-b from-primary/95 to-primary/85 text-primary-foreground shadow-sm shadow-primary/20 hover:border-primary/25 hover:from-primary hover:to-primary/90 hover:shadow-md hover:shadow-primary/25 dark:border-primary-foreground/10;
+  }
 
-.cn-button-variant-glass {
-  @apply border border-white/15 bg-white/10 text-foreground shadow-sm backdrop-blur-md hover:bg-white/20 dark:border-white/10 dark:bg-white/5 dark:hover:bg-white/10;
-}
+  .cn-button-variant-glass {
+    @apply border-white/20 bg-white/45 text-foreground shadow-sm shadow-black/5 backdrop-blur-md hover:border-white/30 hover:bg-white/60 dark:border-white/10 dark:bg-white/8 dark:shadow-black/20 dark:hover:bg-white/12;
+  }
 
   .cn-button-size-xs {
     @apply h-6 gap-1 rounded-[min(var(--radius-md),8px)] px-2 text-xs in-data-[slot=button-group]:rounded-md has-data-[icon=inline-end]:pr-1.5 has-data-[icon=inline-start]:pl-1.5 [&_svg:not([class*='size-'])]:size-3;
