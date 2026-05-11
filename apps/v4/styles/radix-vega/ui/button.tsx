@@ -19,6 +19,9 @@ const buttonVariants = cva(
         destructive:
           "bg-destructive/10 text-destructive hover:bg-destructive/20 focus-visible:border-destructive/40 focus-visible:ring-destructive/20 dark:bg-destructive/20 dark:hover:bg-destructive/30 dark:focus-visible:ring-destructive/40",
         link: "text-primary underline-offset-4 hover:underline",
+        omni: "border border-primary/20 bg-primary/10 text-primary shadow-sm shadow-primary/20 hover:bg-primary hover:text-primary-foreground hover:shadow-md hover:shadow-primary/30",
+        glass:
+          "border border-white/15 bg-white/10 text-foreground shadow-sm backdrop-blur-md hover:bg-white/20 dark:border-white/10 dark:bg-white/5 dark:hover:bg-white/10",
       },
       size: {
         default:
@@ -55,7 +58,7 @@ function Button({
 
   return (
     <Comp
-      data-slot="testtttt"
+      data-slot="omni-button"
       data-variant={variant}
       data-size={size}
       className={cn(buttonVariants({ variant, size, className }))}
