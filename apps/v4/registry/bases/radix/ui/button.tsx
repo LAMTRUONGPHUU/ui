@@ -10,6 +10,8 @@ const buttonVariants = cva(
     variants: {
       variant: {
         default: "cn-button-variant-default",
+        omni: "cn-button-variant-omni",
+        glass: "cn-button-variant-glass",
         outline: "cn-button-variant-outline",
         secondary: "cn-button-variant-secondary",
         ghost: "cn-button-variant-ghost",
@@ -17,9 +19,9 @@ const buttonVariants = cva(
         link: "cn-button-variant-link",
       },
       size: {
-        default: "cn-button-size-default",
         xs: "cn-button-size-xs",
         sm: "cn-button-size-sm",
+        default: "cn-button-size-default",
         lg: "cn-button-size-lg",
         icon: "cn-button-size-icon",
         "icon-xs": "cn-button-size-icon-xs",
@@ -48,7 +50,7 @@ function Button({
 
   return (
     <Comp
-      data-slot="button"
+      data-slot="omni-button"
       data-variant={variant}
       data-size={size}
       className={cn(buttonVariants({ variant, size, className }))}
